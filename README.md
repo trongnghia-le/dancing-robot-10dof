@@ -1,7 +1,6 @@
-# 🤖 10-DOF Bipedal Dancing Robot (Pro Edition)
+# 🤖 10-DOF Bipedal Dancing Robot
 
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)
 
 A high-performance **10-DOF Humanoid Robot** capable of dancing to music beats autonomously. Unlike traditional hard-coded robots, this project utilizes **Sine Wave Algorithms (Oscillators)** to generate smooth, organic, and complex movements like the Moonwalk, Twerking, and Wave motions.
