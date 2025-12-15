@@ -9,9 +9,7 @@ It features **Beat Detection** via a sound sensor and **Auto-Calibration** to ad
 
 ## 🎥 Demo
 
-[![Watch the video](https://img.youtube.com/vi/watch?v=eFbIRL3UvZc/maxresdefault.jpg)](https://youtu.be/watch?v=eFbIRL3UvZc)
-
-> *Click the image above to watch the robot in action!*
+[![Watch the video](https://img.youtube.com/vi/eFbIRL3UvZc/0.jpg)](https://youtu.be/eFbIRL3UvZc)
 
 ## ✨ Key Features
 
