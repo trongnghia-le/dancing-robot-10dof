@@ -11,6 +11,8 @@ It features **Beat Detection** via a sound sensor and **Auto-Calibration** to ad
 
 [![Watch the video](https://img.youtube.com/vi/eFbIRL3UvZc/0.jpg)](https://youtu.be/eFbIRL3UvZc)
 
+> *Click the image above to watch the robot in action!*
+
 ## ✨ Key Features
 
 * **Organic Movement:** Uses `sin(t)` and `cos(t)` math functions for fluid, non-robotic motion.
